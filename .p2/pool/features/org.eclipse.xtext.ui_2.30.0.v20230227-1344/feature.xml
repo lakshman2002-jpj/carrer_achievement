@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feature
+      id="org.eclipse.xtext.ui"
+      label="%featureName"
+      version="2.30.0.v20230227-1344"
+      provider-name="%providerName">
+
+   <description>
+      %description
+   </description>
+
+   <copyright>
+      Copyright (c) 2009, 2018 itemis AG (http://www.itemis.eu) and others.
+
+This program and the accompanying materials 
+are made available under the terms of the Eclipse Public License 2.0 
+which is available at http://www.eclipse.org/legal/epl-2.0.
+
+SPDX-License-Identifier: EPL-2.0
+   </copyright>
+
+   <license url="%licenseURL">
+      %license
+   </license>
+
+   <includes
+         id="org.eclipse.xtext.runtime"
+         version="2.30.0.v20230227-1344"/>
+
+   <plugin
+         id="org.eclipse.xtext.ui"
+         download-size="1781"
+         install-size="3739"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.ui.source"
+         download-size="943"
+         install-size="2638"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.common.types.ui"
+         download-size="230"
+         install-size="507"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.common.types.ui.source"
+         download-size="121"
+         install-size="368"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.common.types.shared"
+         download-size="11"
+         install-size="19"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.common.types.shared.source"
+         download-size="8"
+         install-size="15"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.common.types.shared.jdt38"
+         download-size="12"
+         install-size="22"
+         version="2.30.0.v20230227-1159"
+         fragment="true"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.common.types.shared.jdt38.source"
+         download-size="6"
+         install-size="14"
+         version="2.30.0.v20230227-1159"
+         fragment="true"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.ui.shared"
+         download-size="50"
+         install-size="104"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.ui.shared.source"
+         download-size="21"
+         install-size="56"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.ui.ecore"
+         download-size="8"
+         install-size="10"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.ui.ecore.source"
+         download-size="5"
+         install-size="8"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.ui.codemining"
+         download-size="12"
+         install-size="24"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.ui.codemining.source"
+         download-size="5"
+         install-size="12"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.ui.codetemplates"
+         download-size="177"
+         install-size="413"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.ui.codetemplates.source"
+         download-size="121"
+         install-size="632"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.ui.codetemplates.ide"
+         download-size="122"
+         install-size="357"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.ui.codetemplates.ide.source"
+         download-size="82"
+         install-size="705"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.ui.codetemplates.ui"
+         download-size="117"
+         install-size="258"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.ui.codetemplates.ui.source"
+         download-size="75"
+         install-size="195"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.common.types.edit"
+         download-size="212"
+         install-size="307"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.common.types.edit.source"
+         download-size="85"
+         install-size="291"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.ide"
+         download-size="457"
+         install-size="1056"
+         version="2.30.0.v20230227-1116"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.ide.source"
+         download-size="258"
+         install-size="688"
+         version="2.30.0.v20230227-1116"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.m2e"
+         download-size="17"
+         install-size="34"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.m2e.source"
+         download-size="10"
+         install-size="26"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.buildship"
+         download-size="9"
+         install-size="14"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.buildship.source"
+         download-size="5"
+         install-size="10"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+</feature>

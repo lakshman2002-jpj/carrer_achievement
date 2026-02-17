@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feature
+      id="org.eclipse.xtext.xtext.ui"
+      label="%featureName"
+      version="2.30.0.v20230227-1344"
+      provider-name="%providerName">
+
+   <description>
+      %description
+   </description>
+
+   <copyright>
+      Copyright (c) 2009, 2018 itemis AG (http://www.itemis.eu) and others.
+
+This program and the accompanying materials 
+are made available under the terms of the Eclipse Public License 2.0 
+which is available at http://www.eclipse.org/legal/epl-2.0.
+
+SPDX-License-Identifier: EPL-2.0
+   </copyright>
+
+   <license url="%licenseURL">
+      %license
+   </license>
+
+   <includes
+         id="org.eclipse.xtext.ui"
+         version="2.30.0.v20230227-1344"/>
+
+   <includes
+         id="org.eclipse.xtext.xtext.ui.graph"
+         version="2.30.0.v20230227-1344"
+         optional="true"/>
+
+   <requires>
+      <import plugin="org.eclipse.emf.mwe2.runtime" version="2.14.0" match="greaterOrEqual"/>
+   </requires>
+
+   <plugin
+         id="org.eclipse.xtext.activities"
+         download-size="4"
+         install-size="4"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.activities.source"
+         download-size="2"
+         install-size="2"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.xtext.generator"
+         download-size="922"
+         install-size="2100"
+         version="2.30.0.v20230227-1116"
+         unpack="false"/>
+         
+   <plugin
+         id="org.eclipse.xtext.xtext.generator.source"
+         download-size="883"
+         install-size="3236"
+         version="2.30.0.v20230227-1116"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.xtext.ui"
+         download-size="231"
+         install-size="512"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.xtext.ui.source"
+         download-size="93"
+         install-size="301"
+         version="2.30.0.v20230227-1159"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.xtext.wizard"
+         download-size="217"
+         install-size="421"
+         version="2.30.0.v20230227-1116"
+         unpack="false"/>
+          
+   <plugin
+         id="org.eclipse.xtext.xtext.wizard.source"
+         download-size="161"
+         install-size="590"
+         version="2.30.0.v20230227-1116"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.xtext.doc"
+         download-size="7380"
+         install-size="8514"
+         version="2.30.0.v20230227-1159"/>
+
+</feature>

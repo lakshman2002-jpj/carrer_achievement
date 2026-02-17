@@ -1,0 +1,11 @@
+[core]
+	editor = \"C:\\Users\\chand\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\code\" --wait
+[user]
+	name = C Lakshman
+	maile = luckydarling601@gmail.com
+	email = luckydarling601@gmail.com
+[filter "lfs"]
+	required = true
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
