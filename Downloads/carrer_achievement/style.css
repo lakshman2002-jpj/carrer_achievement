@@ -1,0 +1,220 @@
+/* Fullscreen background */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background: url("login.jpg") no-repeat center center fixed;
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Small container for login, dashboards, and forms */
+.container-small {
+    width: 400px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    text-align: center;
+    margin: auto;
+    overflow-x: auto;
+}
+
+/* Full screen container for data pages */
+.container{
+    width: 95%;
+    max-width: 1400px;
+    min-height: calc(100vh - 60px);
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    text-align: center;
+    margin: 20px auto;
+    overflow-x: auto;
+}
+
+/* Large container for tables and data views */
+.container-large{
+    width: 95%;
+    max-width: 1400px;
+    min-height: calc(100vh - 60px);
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    text-align: center;
+    margin: 20px auto;
+    overflow-x: auto;
+    /* ensure top alignment when body uses flex layout */
+    align-self: flex-start;
+}
+
+
+
+
+
+
+/* Headings */
+h2 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+/* Inputs */
+form input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* Buttons */
+form button {
+    width: 100%;
+    padding: 12px;
+    background: #3498db;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #2980b9;
+}
+
+/* Links */
+a {
+    color: #3498db;
+    font-size: 14px;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+table th {
+    background: #3498db;
+    color: white;
+    font-weight: bold;
+}
+
+table tr:nth-child(even) {
+    background: rgba(240, 240, 240, 0.7);
+}
+
+table tr:hover {
+    background: rgba(200, 230, 255, 0.7);
+}
+
+/* Inline forms (for Approve/Reject buttons) */
+form {
+    margin: 0;
+}
+
+form textarea {
+    width: 100%;
+    height: 50px;
+    margin-bottom: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    padding: 6px;
+    resize: vertical;
+}
+
+/* Buttons inside table */
+form button {
+    margin: 2px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+form button[value="approve"] {
+    background: #2ecc71; /* Green */
+}
+
+form button[value="approve"]:hover {
+    background: #27ae60;
+}
+
+form button[value="reject"] {
+    background: #e74c3c; /* Red */
+}
+
+form button[value="reject"]:hover {
+    background: #c0392b;
+}
+
+/* Delete button styling */
+form button[type="submit"][style*="background: #e74c3c"] {
+    background: #e74c3c !important;
+}
+
+form button[type="submit"][style*="background: #e74c3c"]:hover {
+    background: #c0392b !important;
+}
+/* Inputs & selects inside containers */
+.container input,
+.container select,
+.container-small input,
+.container-small select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.container button,
+.container-small button {
+    width: 100%;
+    padding: 10px;
+    background: #3498db;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.container button:hover,
+.container-small button:hover {
+    background: #2980b9;
+}
+
+/* Success & error messages */
+.success {
+    color: green;
+    margin: 10px 0;
+}
+.error {
+    color: red;
+    margin: 10px 0;
+}

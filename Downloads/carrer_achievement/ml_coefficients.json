@@ -1,0 +1,10 @@
+{
+    "b0": -12.491410003790785,
+    "b_experience": -2.1446510168724524,
+    "b_achievements": 3.5268979386579447,
+    "b_is_assistant": -0.8184469523778429,
+    "b_is_associate": -1.3201573455274218,
+    "b_is_professor": 0.0,
+    "threshold_approve": 0.7,
+    "threshold_review": 0.4
+}
